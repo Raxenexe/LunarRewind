@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.lapata58120.lunarrewind.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftClientMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lunarrewind",
+  "version": "${version}",
+  "name": "LunarRewind",
+  "description": "A client-side rolling gameplay video buffer and manual recorder.",
+  "authors": ["Lapata58120"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.lapata58120.lunarrewind.LunarRewindClient"]
+  },
+  "mixins": ["lunarrewind.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
